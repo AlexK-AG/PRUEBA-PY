@@ -1,4 +1,5 @@
-import testing
+import curpFunction
 
-calculate_sum_result = testing.calculate_sum(5, 10)
-print(f"Sum: {calculate_sum_result}")
+curp_result = curpFunction.calculate_CURP("Juan", "Perez", "Lopez", "01/01/1990", "H", "DF")
+
+print("CURP:", curp_result)
